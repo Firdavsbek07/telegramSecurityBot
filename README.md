@@ -1,6 +1,3 @@
-# telegramSecurityBot
-Telegram bot for security purposes.
-
 ## 1. Idea / Goal
 Telegram Security Bot is designed to make Telegram groups and channels safer by automatically scanning all shared files and removing malicious or infected content before it can harm users.
 
